@@ -1,0 +1,26 @@
+{
+  "name": "3ds-stardew-editor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SV3DS 简体中文存档修改器",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "rust:test": "cargo test --manifest-path src-tauri/Cargo.toml"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.0",
+    "@tauri-apps/plugin-dialog": "2.7.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.0",
+    "typescript": "^5",
+    "vite": "^7"
+  }
+}

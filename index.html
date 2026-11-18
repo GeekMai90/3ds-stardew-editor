@@ -1,0 +1,17 @@
+<!doctype html>
+<!-- [INPUT]: Vite 注入前端入口，Tauri 提供桌面运行时 -->
+<!-- [OUTPUT]: 提供修改器的单页挂载节点与元信息 -->
+<!-- [POS]: 前端文档入口，被 src/main.ts 接管渲染 -->
+<!-- [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md -->
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f0e8" />
+    <title>3DS星露谷物语修改器</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
