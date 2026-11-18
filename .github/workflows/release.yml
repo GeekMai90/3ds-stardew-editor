@@ -33,7 +33,7 @@ jobs:
           - name: Windows x64
             os: windows-latest
             target: x86_64-pc-windows-msvc
-            args: ""
+            args: --bundles nsis
 
     steps:
       - name: Checkout
@@ -72,7 +72,7 @@ jobs:
 
             - macOS Apple Silicon：下载 `aarch64.dmg`
             - macOS Intel：下载 `x64.dmg`
-            - Windows：下载 `x64-setup.exe` 或 `.msi`
+            - Windows：下载 `x64-setup.exe`
 
             使用方法请参阅 [README](https://github.com/GeekMai90/3ds-stardew-editor#使用方法)。
           releaseDraft: false

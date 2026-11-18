@@ -10,7 +10,7 @@
 | --- | --- |
 | macOS Apple Silicon（M1/M2/M3/M4） | `aarch64.dmg` |
 | macOS Intel | `x64.dmg` |
-| Windows 64 位 | `x64-setup.exe` 或 `.msi` |
+| Windows 64 位 | `x64-setup.exe` |
 
 目前安装包没有购买开发者签名证书，首次运行时 macOS 可能需要在“系统设置 → 隐私与安全性”中允许打开，Windows 可能显示 SmartScreen 提示。安装包由 GitHub Actions 从公开源码自动构建。
 
