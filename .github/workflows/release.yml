@@ -64,7 +64,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tagName: v__VERSION__
-          releaseName: 3DS 星露谷物语修改器 v__VERSION__
+          releaseName: 星露谷物语存档修改器 v__VERSION__
           releaseBody: |
             ## 星露谷物语存档修改器
 
