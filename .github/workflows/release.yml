@@ -66,9 +66,11 @@ jobs:
           tagName: v__VERSION__
           releaseName: 3DS 星露谷物语修改器 v__VERSION__
           releaseBody: |
-            ## 3DS 星露谷物语修改器
+            ## 星露谷物语存档修改器
 
-            离线编辑 SV3DS 人物名、农场名和喜欢的事。
+            离线编辑 3DS SV3DS 与 Nintendo Switch JKSV 存档中的人物名、农场名和喜欢的事。
+
+            Switch 支持多个 JKSV ZIP 备份和 ZIP 内多个存档，并保留原始 ZIP。
 
             - macOS Apple Silicon：下载 `aarch64.dmg`
             - macOS Intel：下载 `x64.dmg`

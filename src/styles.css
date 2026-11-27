@@ -1,6 +1,6 @@
 /**
  * [INPUT]: main.ts 生成的应用结构与 assets/farm-header.png 农场横幅
- * [OUTPUT]: 固定窗口内的农场主题视觉层、表单状态和无滚动布局
+ * [OUTPUT]: 固定窗口内的农场主题视觉层、表单状态和独立列表滚动布局
  * [POS]: 前端展示层；只负责空间、颜色、文字层级与交互反馈，不承载业务状态
  * [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
  */
@@ -288,7 +288,64 @@ code {
   gap: 8px;
   flex: 1;
   min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-color: var(--brown) #f7e8bc;
+  scrollbar-width: thin;
 }
+
+.slot-list::-webkit-scrollbar { width: 8px; }
+.slot-list::-webkit-scrollbar-track { border-radius: 999px; background: #f7e8bc; }
+.slot-list::-webkit-scrollbar-thumb { border: 2px solid #f7e8bc; border-radius: 999px; background: var(--brown); }
+
+.save-group { display: flex; flex-direction: column; gap: 6px; }
+
+.archive-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 72px;
+  padding: 8px 10px;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  text-align: left;
+  background: #fff5d8;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.45);
+}
+
+.archive-card:hover,
+.archive-card.expanded { border-color: #769f35; background: #edf8c8; }
+.archive-index { color: var(--brown-dark); background: #f5e3ae; font-size: 10px; }
+
+.archive-arrow {
+  display: grid;
+  place-items: center;
+  align-self: center;
+  width: 24px;
+  height: 28px;
+  color: var(--green-dark);
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+  transform-origin: center;
+  transition: transform 0.15s ease;
+}
+
+.archive-card.expanded .archive-arrow { transform: rotate(90deg); }
+
+.archive-children {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 14px;
+  padding-left: 8px;
+  border-left: 3px solid #d7b879;
+}
+
+.archive-children .slot-card { flex-basis: 68px; min-height: 68px; }
 
 .slot-card {
   display: grid;
@@ -332,7 +389,7 @@ code {
 .slot-card.selected .slot-index { border-color: var(--green-dark); background: var(--green-light); }
 
 .slot-content { min-width: 0; }
-.slot-number { display: block; margin-bottom: 3px; font-size: 15px; font-weight: 900; }
+.slot-number { display: block; margin-bottom: 3px; overflow: hidden; font-size: 15px; font-weight: 900; text-overflow: ellipsis; white-space: nowrap; }
 
 .slot-meta {
   display: block;

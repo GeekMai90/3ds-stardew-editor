@@ -1,8 +1,8 @@
 {
   "name": "3ds-stardew-editor",
   "private": true,
-  "version": "0.1.1",
-  "description": "SV3DS 简体中文存档修改器",
+  "version": "0.1.2",
+  "description": "星露谷物语 3DS 与 Switch 简体中文存档修改器",
   "type": "module",
   "scripts": {
     "dev": "vite",

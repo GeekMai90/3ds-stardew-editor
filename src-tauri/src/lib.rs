@@ -1,6 +1,6 @@
-// [INPUT]: Tauri runtime、dialog plugin、save 模块的命令实现
-// [OUTPUT]: 暴露扫描、读取和写回命令，并启动桌面窗口
-// [POS]: 原生应用编排层，隔离 Tauri 生命周期与存档领域逻辑
+// [INPUT]: Tauri runtime、dialog plugin、save 模块的 3DS/Switch 命令实现
+// [OUTPUT]: 暴露统一扫描、读取和格式分派写回命令，并启动桌面窗口
+// [POS]: 原生应用编排层，隔离 Tauri 生命周期与存档格式适配逻辑
 // [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
 
 mod save;
